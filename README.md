@@ -134,22 +134,8 @@ Applied supervised machine learning techniques to classify penguin species using
 - Troubleshot computational environments and software dependencies.
 - Supported reproducible research through workflow documentation and systematic data management.
 
-## Areas of Interest
-
-- Data Science and Applied Machine Learning
-- Healthcare Analytics and Bioinformatics
-- Economic and Labor Market Analysis
-- Statistical Modeling and Predictive Analytics
-- Data Engineering and Automation
-- Business Intelligence
-- Data Visualization and Storytelling
-- Quantitative Research
-
 ## Professional Links
 
 - [GitHub](https://github.com/zxinah)
 - [RPubs](https://rpubs.com/zainah)
 
----
-
-This portfolio is continuously updated as I expand my technical expertise, complete new research projects, and explore additional applications of data science.
