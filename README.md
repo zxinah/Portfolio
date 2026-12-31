@@ -49,7 +49,7 @@ Investigated whether wage growth kept pace with inflation in the New York metrop
 
 **Technologies:** R, REST APIs, JSON, Tidyverse, ggplot2, Statistical Modeling
 
-[View Published Analysis](https://rpubs.com/zainah/1479207)
+[Source Code & Documentation](https://github.com/zxinah/nyc-inflation-wage-analysis) | [Published Analysis](https://rpubs.com/zainah/1479207) | [Presentation](https://github.com/zxinah/nyc-inflation-wage-analysis/blob/main/analysis-presentation.pdf)
 
 ### 2. Metagenomic Sequencing Data Processing
 
